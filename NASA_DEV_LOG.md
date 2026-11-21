@@ -2,3 +2,6 @@
 
 ## Nov 19 - T-MINUS Development Log
 - Initialized mission log for T-MINUS: Rocket & Mission Builder (NASA Space Apps Challenge 2026).
+
+## Nov 21 - CubeSat Integration Bay
+- Verified live power, data, and mass budget calculations for the 3U CubeSat.
