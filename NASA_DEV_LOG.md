@@ -5,3 +5,6 @@
 
 ## Nov 21 - CubeSat Integration Bay
 - Verified live power, data, and mass budget calculations for the 3U CubeSat.
+
+## Nov 22 - VAB & Pathfinder Stacking
+- Refined star-order bolt torque validation across 3 passes on the Pathfinder stack.
