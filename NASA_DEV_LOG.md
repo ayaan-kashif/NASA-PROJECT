@@ -32,3 +32,6 @@
 
 ## Dec 09 - Pre-Submission Polish
 - Completed final repository documentation and Windows/WebGL build checks.
+
+## Nov 23 - Launch Pad Pre-Flight Checklist
+- Verified Remove-Before-Flight pin sequence, arming state, and 4-role GO/NO-GO poll.
