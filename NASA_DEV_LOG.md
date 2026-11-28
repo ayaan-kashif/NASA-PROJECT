@@ -11,3 +11,6 @@
 
 ## Nov 27 - Avionics Bay Wiring
 - Checked 11-cable telemetry, pyro separation, and Safe/Arm plug routing.
+
+## Nov 28 - Flight Physics Solver
+- Audited double-precision fixed-step ascent trajectory and max-Q thresholds.
