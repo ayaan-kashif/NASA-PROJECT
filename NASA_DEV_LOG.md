@@ -14,3 +14,6 @@
 
 ## Nov 28 - Flight Physics Solver
 - Audited double-precision fixed-step ascent trajectory and max-Q thresholds.
+
+## Nov 29 - FloodWatch-1 & Landsat Debrief
+- Verified Lake Manchar (2022 Pakistan floods) Landsat image downsampling by camera GSD.
