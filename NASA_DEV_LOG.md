@@ -17,3 +17,6 @@
 
 ## Nov 29 - FloodWatch-1 & Landsat Debrief
 - Verified Lake Manchar (2022 Pakistan floods) Landsat image downsampling by camera GSD.
+
+## Dec 01 - Failure Lab Scenarios
+- Reviewed seeded faults in Broken Pathfinder and Apollo 12 EECOM 20-second timer.
