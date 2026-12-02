@@ -20,3 +20,6 @@
 
 ## Dec 01 - Failure Lab Scenarios
 - Reviewed seeded faults in Broken Pathfinder and Apollo 12 EECOM 20-second timer.
+
+## Dec 02 - Historical Flight Missions
+- Checked stage figures for Saturn V (Moonshot) and Rehbar-I (1962 Sonmiani launch).
