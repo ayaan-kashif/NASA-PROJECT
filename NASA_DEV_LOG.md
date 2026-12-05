@@ -23,3 +23,6 @@
 
 ## Dec 02 - Historical Flight Missions
 - Checked stage figures for Saturn V (Moonshot) and Rehbar-I (1962 Sonmiani launch).
+
+## Dec 05 - HOUSTON & Space Guide
+- Audited 28 searchable Space Guide entries in codex.json and offline HOUSTON hints.
