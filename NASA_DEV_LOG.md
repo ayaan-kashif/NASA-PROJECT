@@ -29,3 +29,6 @@
 
 ## Dec 07 - Judge Mode (F9) Walkthrough
 - Tested 6-step Judge Mode demo flow from fault injection to orbit insertion.
+
+## Dec 09 - Pre-Submission Polish
+- Completed final repository documentation and Windows/WebGL build checks.
